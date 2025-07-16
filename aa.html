@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sustainable Solutions Organization</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        /* About Us Section */
+        .about-section {
+            padding: 60px 0;
+            background-color: white;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .about-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .mission-story {
+            flex: 1;
+        }
+        
+        .mission-story h2 {
+            font-size: 2.2rem;
+            color: #2c5e3f;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .mission-story h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: #4CAF50;
+        }
+        
+        .mission-story p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        .highlight {
+            color: #2c5e3f;
+            font-weight: 600;
+        }
+        
+        .values-list {
+            margin: 30px 0;
+            list-style: none;
+        }
+        
+        .values-list li {
+            margin-bottom: 15px;
+            padding-left: 35px;
+            position: relative;
+            font-size: 1.05rem;
+        }
+        
+        .values-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+            font-weight: bold;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 2px solid #4CAF50;
+            margin-top: 10px;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: #4CAF50;
+        }
+        
+        .image-container {
+            flex: 1;
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .image-container:hover img {
+            transform: scale(1.03);
+        }
+        
+        .image-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 15px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                gap: 30px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .mission-story, .image-container {
+                width: 100%;
+            }
+            
+            .mission-story h2 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .about-section {
+                padding: 40px 0;
+            }
+            
+            .cta-button {
+                display: block;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="mission-story">
+                    <h2>Our Journey of Impact</h2>
+                    <p>In 2010, we began with a simple belief: <span class="highlight">every community deserves access to sustainable solutions</span>. What started as a small initiative to provide clean water in one village has grown into a global movement spanning 30 countries.</p>
+                    
+                    <p>Our mission remains focused on creating lasting change through <span class="highlight">education, healthcare, and economic empowerment</span>. To date, we've impacted over <span class="highlight">500,000 lives</span>, but our work is far from done.</p>
+                    
+                    <ul class="values-list">
+                        <li><strong>Compassion:</strong> We meet communities where they are, listening to their unique needs.</li>
+                        <li><strong>Integrity:</strong> Every dollar donated is accounted for with full transparency.</li>
+                        <li><strong>Sustainability:</strong> We build programs that continue to thrive long after our initial involvement.</li>
+                    </ul>
+                    
+                    <a href="#" class="cta-button">Join Our Mission</a>
+                </div>
+                
+                <div class="image-container">
+                    <img src="kt1/Kalayilayi (2).jpg" alt="Our diverse team collaborating on community projects" loading="lazy">
+                    <div class="image-caption">Our leadership team discussing sustainable solutions in Kenya, 2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
