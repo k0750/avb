@@ -1,109 +1,71 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Story of the Founder</title>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Josefin Sans', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-        nav {
-            background: #333;
-            color: white;
-            padding: 15px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-        }
-        nav ul li {
-            position: relative;
-            padding: 10px 15px;
-            cursor: pointer;
-        }
-        nav ul li:hover {
-            background: #555;
-        }
-        nav ul li ul {
-            display: none;
-            position: absolute;
-            background: #333;
-            top: 100%;
-            left: 0;
-            padding: 0;
-            min-width: 220px;
-        }
-        nav ul li:hover ul {
-            display: block;
-        }
-        nav ul li ul li {
-            display: block;
-            padding: 10px;
-        }
-        .container {
-            max-width: 900px;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            margin-top: 20px;
-            border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-        .founder-section {
-            display: flex;
-            align-items: center;
-        }
-        .founder-section img {
-            width: 200px;
-            border-radius: 10px;
-            margin-right: 20px;
-        }
-    </style>
-</head>
-<body>
+<style>
+  .hero {
+  position: relative;
+}
 
-    <nav>
-        <div><strong>Kalayilayi and Sons</strong></div>
-        <ul>
-            <li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
-            <li>About Us
-                <ul>
-                    <li><a href="founder.html" style="color: white; text-decoration: none;">Story of the Founder</a></li>
-                    <li><a href="structure.html" style="color: white; text-decoration: none;">Structure</a></li>
-                    <li><a href="committee.html" style="color: white; text-decoration: none;">Meet the Committee Members</a></li>
-                    <li><a href="values.html" style="color: white; text-decoration: none;">Core Values</a></li>
-                </ul>
-            </li>
-            <li>Get Involved</li>
-            <li>Work for Us</li>
-            <li>Search for a Child</li>
-        </ul>
-    </nav>
+/* Image */
+.hero-image {
+  position: relative;
+}
+.hero-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 
-    <div class="container">
-        <h2>Story of the Founder</h2>
-        <div class="founder-section">
-            <img src="kt1/rf.jpg" alt="Founder Image">
-            <p>
-                Being the last born of 5 siblings with a single mother, <strong>SSAKA DAGLOUS</strong> didn't experience a 
-                fatherly figure at home. Growing up in Bulwa zone, Kampala, he witnessed his beloved mother struggling 
-                to cater for 5 kids' school fees, provide basic needs, and at the same time, act as a father.  
-                <br><br>
-                Inspired by these hardships, he founded <strong>Kalayilayi and Sons</strong>, dedicated to improving 
-                children's lives through education, healthcare, and community support.
-            </p>
-        </div>
-    </div>
+/* Gradient overlay (only visible when text overlays image) */
+.hero-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.2));
+  z-index: 1;
+}
 
-</body>
-</html>
+/* Hero text on desktop (inside image) */
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translateY(-50%);
+  color: white;
+  z-index: 2;
+  max-width: 40%;
+}
+
+/* -------- Small screens -------- */
+@media (max-width: 768px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-text {
+    position: static;   /* move text out */
+    transform: none;
+    color: black;       /* normal text color */
+    max-width: 100%;
+    padding: 1rem;
+    background: none;   /* no overlay background */
+    z-index: auto;
+    text-align: left;
+  }
+
+  .hero-image::before {
+    display: none; /* remove gradient overlay */
+  }
+}
+
+</style> 
+ <div class="hero">
+  <div class="hero-text">
+    <h1>Sponsoring a Child with Kalayilayi and Sons</h1>
+    <p>Sponsoring a child is a personal way to show God's love to a child in need.</p>
+    <p>For $40 a month, you'll help that child and other vulnerable children in their community to stand tall, free from poverty.</p>
+    <button class="btn">Donate Now</button>
+  </div>
+
+  <div class="hero-image">
+    <img src="kt1/home spon 22.jpg" alt="Child sponsorship">
+  </div>
+</div>

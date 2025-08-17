@@ -1,3 +1,8 @@
+/* Make text scale down on smaller devices */
+h1, h2, h3, p {
+  font-size: clamp(1rem, 2vw, 2rem); /* responsive scaling */
+  line-height: 1.4;
+}
 /* General Reset */
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap');
 * {
@@ -184,16 +189,16 @@ body {
       z-index: 1;
     }
 
-    .content-overlay h1 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-      color: black;
-    }
-
-    .content-overlay p {
-      font-size: 1.5rem;
-      color: #0e0d0d;
-    }
+    h1 {
+    font-size: 1.5rem;
+  }
+  p {
+    font-size: 1rem;
+  }
+  .text-container {
+    padding: 0.5rem;
+  }
+}
 
   
 }
@@ -226,7 +231,7 @@ body {
 }
 
 .content-overlay h1 {
-  font-size: 5rem;
+  font-size: 3.5rem;
   margin-bottom: 10px;
   color:#0e0d0d;
 }
